@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+
+    android:background="@drawable/item_bg"
+    android:padding="10dp"
+    android:layout_margin="6dp"
+    android:elevation="2dp">
+
+    <!-- Cover -->
+    <ImageView
+        android:id="@+id/imgCover"
+        android:layout_width="70dp"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:layout_marginEnd="10dp"/>
+
+    <!-- Info -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Manga Title"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="?attr/colorOnBackground"
+            android:maxLines="2"
+            android:ellipsize="end"/>
+
+        <!-- Author -->
+        <TextView
+            android:id="@+id/txtAuthor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Author"
+            android:textSize="12sp"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:layout_marginTop="2dp"/>
+
+        <!-- Download info -->
+        <TextView
+            android:id="@+id/txtDownloaded"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Đã tải 5 chap"
+            android:textSize="12sp"
+            android:textColor="?attr/colorPrimary"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+
+    <!-- Icon Download -->
+    <ImageView
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@android:drawable/stat_sys_download_done"
+        app:tint="?attr/colorPrimary"
+        android:layout_marginEnd="8dp"/>
+
+    <!-- Delete -->
+    <ImageView
+        android:id="@+id/btnDelete"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_delete"
+        app:tint="?attr/colorPrimary"/>
+
+</LinearLayout>

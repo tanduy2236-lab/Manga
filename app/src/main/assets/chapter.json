@@ -1,0 +1,14 @@
+[
+  {
+    "id":1,
+    "mangaId":1,
+    "chapterNumber":1,
+    "title":"Chapter 1"
+  },
+  {
+    "id":2,
+    "mangaId":1,
+    "chapterNumber":2,
+    "title":"Chapter 2"
+  }
+]

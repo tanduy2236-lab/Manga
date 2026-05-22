@@ -1,0 +1,27 @@
+[
+  {
+    "id":1,
+    "title":"Naruto",
+    "author":"Kishimoto",
+    "description":"Ninja story",
+    "status":"Completed",
+    "cover":"https://upload.wikimedia.org/wikipedia/en/9/94/NarutoCoverTankobon1.jpg"
+  },
+  {
+    "id":2,
+    "title":"One Piece",
+    "author":"Oda",
+    "description":"Pirate story",
+    "status":"Ongoing",
+    "cover":"https://cdn.myanimelist.net/images/manga/2/253146.jpg"
+  },
+
+  {
+    "id":3,
+    "title":"Bleach",
+    "author":"Tite Kubo",
+    "status":"Completed",
+    "description":"Soul reaper story",
+    "cover":"bleach.jpg"
+  }
+]
