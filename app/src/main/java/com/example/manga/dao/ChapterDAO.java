@@ -17,7 +17,6 @@ public interface ChapterDAO {
 
     @Query("SELECT * FROM chapter WHERE id = :id LIMIT 1")
     Chapter getChapterById(int id);
-
     @Query("DELETE FROM chapter WHERE mangaId = :mangaId")
     void deleteByManga(int mangaId);
 

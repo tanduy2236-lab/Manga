@@ -17,4 +17,5 @@ public interface CommentDAO {
 
     @Query("SELECT * FROM Comment WHERE mangaId = :mangaId ORDER BY timestamp DESC")
     List<Comment> getCommentsByManga(int mangaId);
+
 }

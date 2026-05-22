@@ -34,7 +34,6 @@ public class ChapterAdapter extends RecyclerView.Adapter<ChapterAdapter.ChapterV
         View view = LayoutInflater.from(context).inflate(R.layout.item_chapter, parent, false);
         return new ChapterViewHolder(view);
     }
-
     @Override
     public void onBindViewHolder(ChapterViewHolder holder, int position) {
         Chapter chapter = chapterList.get(position);
