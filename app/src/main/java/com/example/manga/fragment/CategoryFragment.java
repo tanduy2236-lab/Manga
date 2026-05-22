@@ -64,7 +64,6 @@ public class CategoryFragment extends Fragment {
 
         rvCategory.setAdapter(adapter);
 
-
         return view;
     }
     @Override

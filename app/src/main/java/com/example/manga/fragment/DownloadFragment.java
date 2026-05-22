@@ -46,7 +46,6 @@ public class DownloadFragment extends Fragment {
         return inflater.inflate(R.layout.fragment_download, container, false);
 
     }
-
     @Override
     public void onViewCreated(
             @NonNull View view,

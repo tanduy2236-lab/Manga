@@ -108,7 +108,6 @@ public class HomeFragment extends Fragment {
 
         return view;
     }
-
     private void setupSearch(List<Manga> list) {
         if (rvSearchResult == null || searchView == null) return;
 

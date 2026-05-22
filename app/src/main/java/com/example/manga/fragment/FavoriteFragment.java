@@ -73,8 +73,6 @@ public class FavoriteFragment extends Fragment {
 
         return view;
     }
-
-
     private void loadFavorites(){
 
         List<Favorite> favList =
