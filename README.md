@@ -27,18 +27,18 @@
 
 ### Màn hình đăng nhập
 
-![Login](screenshots/login.png)
+![Login](app/src/main/java/com/example/manga/screenshots/login.png)
 
 ### Trang chủ
 
-![Home](screenshots/home.png)
+![Home](app/src/main/java/com/example/manga/screenshots/home.png)
 
 ### Màn hình thể loại
 
-![Detail](screenshots/detail.png)
+![Detail](app/src/main/java/com/example/manga/screenshots/detail.png)
 ### Màn hình đọc
 
-![Detail](screenshots/reader.png)
+![Detail](app/src/main/java/com/example/manga/screenshots/reader.png)
 
 ### Danh sách truyện yêu thích
 
@@ -46,7 +46,7 @@
 
 ### Danh sách truyện yêu thích
 
-![Detail](screenshots/favorite.png)
+![Detail](app/src/main/java/com/example/manga/screenshots/favorite.png)
 
 ## Cài đặt
 
