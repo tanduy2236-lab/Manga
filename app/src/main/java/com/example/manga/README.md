@@ -50,7 +50,8 @@
 
 ## Cài đặt
 
-1. Clone repository
-2. Mở bằng Android Studio
-3. Sync Gradle
-4. Chạy ứng dụng
+1. Clone repository.
+2. Mở dự án bằng Android Studio.
+3. Sync Gradle.
+4. Thêm file `google-services.json` để sử dụng Firebase Authentication.
+5. Chạy ứng dụng trên thiết bị Android hoặc Android Emulator.
