@@ -28,8 +28,8 @@ public interface ReadingHistoryDAO {
     List<ReadingHistory> getAllHistory(String uid);
 
 
-    @Query("SELECT * FROM reading_history WHERE userId = :uid ORDER BY timestamp DESC LIMIT 1")
-    ReadingHistory getLastHistory(String uid);
+//    @Query("SELECT * FROM reading_history WHERE userId = :uid ORDER BY timestamp DESC LIMIT 1")
+//    ReadingHistory getLastHistory(String uid);
 
     @Query("SELECT * FROM reading_history WHERE userId = :uid ORDER BY timestamp DESC LIMIT :limit")
     List<ReadingHistory> getRecentHistory(String uid, int limit);

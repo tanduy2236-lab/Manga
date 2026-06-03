@@ -29,11 +29,11 @@ public interface ChapterDAO {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     long insert(Chapter chapter);
 
-    @Query("SELECT * FROM chapter WHERE id = :id LIMIT 1")
-    Chapter getById(int id);
-
-    @Query("SELECT * FROM chapter WHERE apiId = :apiId AND mangaId = :mangaId LIMIT 1")
-    Chapter getByApiIdAndManga(String apiId, int mangaId);
+//    @Query("SELECT * FROM chapter WHERE id = :id LIMIT 1")
+//    Chapter getById(int id);
+//
+//    @Query("SELECT * FROM chapter WHERE apiId = :apiId AND mangaId = :mangaId LIMIT 1")
+//    Chapter getByApiIdAndManga(String apiId, int mangaId);
 
     @Query("SELECT * FROM chapter WHERE chapterNumber = :number AND mangaId = :mangaId LIMIT 1")
     Chapter getChapterByNumberAndManga(String number, int mangaId);

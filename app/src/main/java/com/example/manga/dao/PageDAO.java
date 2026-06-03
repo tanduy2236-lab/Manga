@@ -31,8 +31,8 @@ public interface PageDAO {
     @Query("DELETE FROM page WHERE chapterId = :chapterId")
     void deleteByChapter(int chapterId);
 
-    @Query("UPDATE page SET localPath = :path WHERE id = :pageId")
-    void updateLocalPath(int pageId, String path);
+//    @Query("UPDATE page SET localPath = :path WHERE id = :pageId")
+//    void updateLocalPath(int pageId, String path);
 
     @Update
     void update(Page page);
@@ -68,7 +68,7 @@ public interface PageDAO {
                     "WHERE chapterId = :chapterId"
     )
     void clearDownloadedByChapter(int chapterId);
-    @Query("DELETE FROM page")
-    void deleteAll();
+//    @Query("DELETE FROM page")
+//    void deleteAll();
 }
 

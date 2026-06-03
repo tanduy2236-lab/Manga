@@ -28,8 +28,8 @@ public interface CategoryDAO {
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     void insertIgnore(Category category);
 
-    @Query("SELECT * FROM category WHERE apiId = :apiId LIMIT 1")
-    Category getByApiId(String apiId);
+//    @Query("SELECT * FROM category WHERE apiId = :apiId LIMIT 1")
+//    Category getByApiId(String apiId);
     @Query("SELECT * FROM category WHERE name = :name LIMIT 1")
     Category getByName(String name);
 
